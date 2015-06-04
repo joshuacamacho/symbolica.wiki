@@ -1,4 +1,4 @@
 # Menu
-* [[Calculus]]
-    *[[Integral]]
+* [[Calculus]]  
+    * [[Integral]]
 * [[Linear Algebra]]
