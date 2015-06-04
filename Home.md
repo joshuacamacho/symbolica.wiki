@@ -1,3 +1,3 @@
 # Welcome to the Symbolica Wiki!
 
-##  What is Symbolica?
+### What is Symbolica?
