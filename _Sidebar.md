@@ -5,3 +5,4 @@
     * [[Differential]]
     * [[Integral]]
 * [[Linear Algebra]]
+    * [[Matrices]]
