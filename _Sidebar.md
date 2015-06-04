@@ -1,2 +1,3 @@
 # Menu
 * [[Calculus]]
+* [[Linear Algebra]]
