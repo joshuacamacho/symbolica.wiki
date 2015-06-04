@@ -1,1 +1,1 @@
-# Welcome to the symbolica wiki!
+# Welcome to the Symbolica Wiki!
