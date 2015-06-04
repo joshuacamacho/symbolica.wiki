@@ -1,1 +1,1 @@
-# So ugh.. rectangles are a cool shape
+# So uhhh.. rectangles are a cool shape
