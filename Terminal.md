@@ -54,15 +54,12 @@ Description: Takes the derivative of a function that the user has defined given 
 Syntax: differentiate "function name"
 
           ex. differentiate f(x)
-          
               output: cos(x)
 
               differentiate g
-
               output: -sin(x)
 
               differentiate whatever
-
               output: sec^2(x)
 
 
@@ -73,14 +70,11 @@ Description: Takes the integral of a function that the user has defined given th
 Syntax: integrate "function name"
 
             ex. integrate f(x)
-
                 output: -cos(x)
 
                 integrate g
-
                 output: sin(x)
 
                 integrate whatever
-
                 output: ln(sec(x))
             
