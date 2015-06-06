@@ -14,7 +14,7 @@ Syntax: define "function name" = "mathematical function"
 
                 define whatever = tan(x)
 
-### print
+### print:
 Description: Prints out all of the functions the user has defined up to this point.
 
 Syntax: print
@@ -24,7 +24,7 @@ Syntax: print
                output: {f(x)=sin(x),g=cos(x),whatever=tan(x)}
 
 
-### clear
+### clear:
 
 Description: Clears the terminal screen and restores it to the screen printed when the program first ran
 
@@ -34,7 +34,7 @@ Syntax: clear
 
                output: ------------------------Symbolica Terminal------------------------
 
-### exit
+### exit:
 
 Description: Closes the terminal and exits
 
@@ -46,7 +46,7 @@ Syntax: exit
 
 ## Mathematical
 
-### differentiate
+### differentiate:
 
 Description: Takes the derivative of a function that the user has defined given the name they assigned to it.
 
@@ -62,7 +62,7 @@ Syntax: differentiate "function name"
               output: sec^2(x)
 
 
-### integrate
+### integrate:
 
 Description: Takes the integral of a function that the user has defined given the name they assigned to it.
 
