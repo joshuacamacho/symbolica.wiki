@@ -7,11 +7,11 @@ Symbolica is capable of handling some basic types of integration. Currently, Sym
 ### Implementation Details
 Integration is implemented recursively, using a tree to break the equation input by different cases. 
 
-Syntax: 
-    Integral foo = new Integral();
-    System.out.println( foo.eval("cos(x)") );
+
+        Integral foo = new Integral();
+        System.out.println( foo.eval("cos(x)") );
 
 Output
-Syntax: sin(x)
+     sin(x)
 
 ### Examples
