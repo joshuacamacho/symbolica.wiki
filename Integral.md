@@ -77,4 +77,10 @@ The eval function starts the recursive method, aptly named **recurse()**
 This diagram gives a picture of how a function like (2/3)*(cos(x)+1)+sin(x)+x^(2) would get broken up into the tree
 
 ![](http://i.imgur.com/Tsuntec.jpg)
+
+The function is broken apart until the base function is found. Then the CommonIntegralMap class is called and the tree returns up, connecting the children with the appropriate operator.
+```java
+        CommonIntegralMap m= new CommonIntegralMap();
+        return m.getIntegral(input);
+```
 ### Examples
