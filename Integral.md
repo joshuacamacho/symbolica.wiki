@@ -5,14 +5,63 @@
 Symbolica is capable of handling some basic types of integration. Currently, Symbolica supports the integration of any elementary function as well as some basic U-Substitution problems.
 
 ### Implementation Details
-Integration is implemented recursively, using a tree to break the equation input by different cases. 
+Integration is implemented recursively, using a tree to break the equation input by different cases. A new integral instance is created and passing the equation into the **eval()** function creates the tree and solves the integral. Then **get_antiderivative()** is called to return the evaluated integral. 
 
 
         Integral foo = new Integral();
-        System.out.println( foo.eval("cos(x)") );
-
+        foo.eval("cos(x)");
+        System.out.println(foo.get_antiderivative());
 Output
 
         sin(x)
 
+A token class is used in the tree. It looks like this
+
+        // Token Class to be used in integral tree 
+        public class Node {
+	  String data; // The current function being evaluated
+          String termConnect; // Operator connecting the children
+	  Node leftchild;
+	  Node rightchild;
+        }
+
+The eval function starts the recursive method, aptly named **recurse()** Psuedocode for the recursive method
+        
+        public String recurse(Node n, String s){
+		n.data=s;
+		if(multipleTerms(s)){
+			String top=getTopTerm(s);
+			String bottom=getBottomTerm(s);
+                        n.termConnect=getTermConnect(s);
+			n.leftchild=new Node();
+			n.rightchild=new Node();
+			n.leftchild.data=recurse(n.leftchild,top);
+			n.rightchild.data=recurse(n.rightchild,bottom);
+			return n.leftchild.data + n.termConnect + n.rightchild.data;
+		}
+		if(constantMultiplier(s)){
+			if(multipleTerms(getBase(s))){
+				String mult=getMult(s);
+				s=getBase(s);
+				String top=getTopTerm(s);
+				String bottom=getBottomTerm(s);
+                                n.termConnect=getTermConnect(s);
+				n.leftchild=new Node();
+				n.rightchild=new Node();
+				n.leftchild.data=recurse(n.leftchild,top);
+				n.rightchild.data=recurse(n.rightchild,bottom);
+				return mult+ "*(" + n.leftchild.data + n.termConnect + n.rightchild.data+")";
+			}else{
+				String mult=getMult(s);
+				s=getBase(s);
+				CommonIntegralMap m= new CommonIntegralMap();
+				return mult+"*"+m.getIntegral(s);
+			}
+		}
+		if(!multipleTerms(s)){
+			CommonIntegralMap m= new CommonIntegralMap();
+			return m.getIntegral(s);
+		}
+		return "Unable to evaluate";
+	}
 ### Examples
