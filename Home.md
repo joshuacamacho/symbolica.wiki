@@ -2,7 +2,7 @@
 ***
 
 ### What is Symbolica?
-Symbolica is a package of mathematical calculators for mathematics beyond simple arithmetic. Symbolica addresses common problems found in calculus, linear algebra, and other fields of mathematics. Symbolica's command line interface allows the user to define and operate on mathematical functions, matrices, vector functions and other mathematical objects.
+Symbolica is a package of mathematical calculators for mathematics beyond simple arithmetic. Symbolica addresses common problems found in calculus, linear algebra, and other fields of mathematics. Symbolica's command line interface allows the user to define and operate on mathematical functions, vector functions, matrices, and other mathematical objects.
 
 ![](http://i.imgur.com/pd6yVCb.png?1)
 
