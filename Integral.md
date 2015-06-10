@@ -20,18 +20,24 @@ A token class is used in the tree. It looks like this
 ```java
         // Token Class to be used in integral tree 
         public class Node {
-	  String data; // The current function being evaluated
-          String termConnect; // Operator connecting the children
-	  Node leftchild;
-	  Node rightchild;
+	    String data; // The current function being evaluated
+            String termConnect; // Operator connecting the children
+	    Node leftchild;
+	    Node rightchild;
         }
 ```
-The eval function starts the recursive method, aptly named **recurse()** Psuedocode for the recursive method
+The eval function starts the recursive method, aptly named **recurse()**
 
 ```java       
-        public String recurse(Node n, String s){
-		n.data=s;
-		if(multipleTerms(s)){
+        public String recurse(Node n, String input){
+		n.data = input ; // set current node to input
+		if( multipleTerms(input) ){
+                        // check if input has multiple terms separated by + or -
+                        // example: cos(x)+sin(x) would be two terms
+                        // eample: 45*cos(x) is one term
+                        // if it is multiple terms set children calling recurse()
+                        // Store the + or - in termConnect
+                        // return the children connected by termConnect
 			String top=getTopTerm(s);
 			String bottom=getBottomTerm(s);
                         n.termConnect=getTermConnect(s);
