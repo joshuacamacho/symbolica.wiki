@@ -1,1 +1,2 @@
-Symbolica is controlled through its command line interface called the Symbolica Terminal. The Symbolica Terminal is modeled after terminals found in other mathematical software such as MathWork's Matlab and GNU Octave. For in depth documentation regarding how to operate the terminal, see the 
+# Terminal
+Symbolica is controlled through its command line interface called the Symbolica Terminal. The Symbolica Terminal is modeled after terminals found in other mathematical software such as MathWork's Matlab and GNU Octave. For in depth documentation regarding how to operate the terminal, see the [Terminal Guide](https://github.com/joshuacamacho/symbolica/wiki/Terminal)
