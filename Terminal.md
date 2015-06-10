@@ -1,6 +1,6 @@
 Symbolica is controlled through its terminal GUI. Several keywords exist to access the functionality of the respective mathematical operations.
 
-# Key Words
+# Commands
 
 ## Terminal Related
 ### define:
