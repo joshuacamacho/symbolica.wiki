@@ -17,7 +17,7 @@ Output
         sin(x)
 
 A token class is used in the tree. It looks like this
-
+```java
         // Token Class to be used in integral tree 
         public class Node {
 	  String data; // The current function being evaluated
@@ -25,9 +25,10 @@ A token class is used in the tree. It looks like this
 	  Node leftchild;
 	  Node rightchild;
         }
-
+```
 The eval function starts the recursive method, aptly named **recurse()** Psuedocode for the recursive method
-        
+
+```java       
         public String recurse(Node n, String s){
 		n.data=s;
 		if(multipleTerms(s)){
@@ -65,4 +66,5 @@ The eval function starts the recursive method, aptly named **recurse()** Psuedoc
 		}
 		return "Unable to evaluate";
 	}
+```
 ### Examples
