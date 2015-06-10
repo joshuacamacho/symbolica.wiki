@@ -7,4 +7,4 @@ Symbolica is a package of mathematical calculators for mathematics beyond simple
 ![](http://i.imgur.com/pd6yVCb.png?1)
 
 ### How do I get started?
-To start using symbolica, take a look at the How to Use guide
+To start using symbolica, take a look at the [How to Use guide](https://github.com/joshuacamacho/symbolica/wiki/How-to-Use)
