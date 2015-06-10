@@ -32,12 +32,12 @@ The eval function starts the recursive method, aptly named **recurse()**
         public String recurse(Node n, String input){
 		n.data = input ; // set current node to input
 		if( multipleTerms(input) ){
-                        // check if input has multiple terms separated by + or -
-                        // example: cos(x)+sin(x) would be two terms
-                        // eample: 45*cos(x) is one term
-                        // if it is multiple terms set children calling recurse()
-                        // Store the + or - in termConnect
-                        // return the children connected by termConnect
+                    // check if input has multiple terms separated by + or -
+                    // example: cos(x)+sin(x) would be two terms
+                    // eample: 45*cos(x) is one term
+                    // if it is multiple terms set children calling recurse()
+                    // Store the + or - in termConnect
+                    // return the children connected by termConnect
 			String top=getTopTerm(s);
 			String bottom=getBottomTerm(s);
                         n.termConnect=getTermConnect(s);
