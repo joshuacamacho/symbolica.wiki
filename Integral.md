@@ -1,4 +1,4 @@
-#![](http://i.imgur.com/iJkBoQV.png) Integral Calculus
+#![](http://i.imgur.com/qpTh1us.png) Integral Calculus
 
 
 ### Capabilities
