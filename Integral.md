@@ -12,6 +12,6 @@ Integration is implemented recursively, using a tree to break the equation input
         System.out.println( foo.eval("cos(x)") );
 
 Output
-     sin(x)
+        sin(x)
 
 ### Examples
