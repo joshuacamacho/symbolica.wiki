@@ -24,6 +24,7 @@ public class Parse_Tree extends Binary_Tree<Token>{
 ### Examples
 
 **Chain Rule**
+
 Input:
 
     define f(x) = sin(ln(x))
@@ -34,6 +35,7 @@ Output:
     cos(ln(x))1/(x)
 
 **Chain and Product Rule**
+
 Input:
 
     define g(x) = sin(cos(x))x^(7)
