@@ -30,7 +30,8 @@ The eval function starts the recursive method, aptly named **recurse()**. Psuedo
 
       
         public String recurse(Node n, String input){
-            set current node to input
+
+            set current node data equal to input
             
             if( The input is multiple terms separated by a + or - ){
                   //Recursive case
