@@ -1,4 +1,4 @@
-Symbolica is controlled through its terminal GUI. Several keywords exist to access the functionality of the respective mathematical operations.
+Symbolica is controlled through its command line interface terminal. Several commands exist to access the functionality of the corresponding mathematical operations.
 
 # Commands
 
@@ -76,4 +76,13 @@ Syntax: integrate "function name"
 
                 integrate whatever
                 output: ln(sec(x))
-            
+  
+
+# Navigation
+The Symbolica Terminal can be navigated in a similar fashion as the Linux Bash shell or Windows Power Shell
+
+### Up Arrow Key
+Scrolls up through the command history and displays the previous command
+
+### Down Arrow key          
+Scrolls down through the command history and displays the next command
