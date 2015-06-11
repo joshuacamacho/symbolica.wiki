@@ -1,1 +1,1 @@
-la
+The linear algebra package contains support for various matrix computations
