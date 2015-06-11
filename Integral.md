@@ -59,9 +59,7 @@ The eval function starts the recursive method, aptly named **recurse()**. Psuedo
                     Make new CommonIntegralMap instance
                     return the evaluted integral for the base part of input 
 		}
-
-		
-	}
+        }
 
 
 This diagram gives a picture of how a function like (2/3)*(cos(x)+1)+sin(x)+x^(2) would get broken up into the tree
