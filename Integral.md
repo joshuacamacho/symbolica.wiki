@@ -79,6 +79,7 @@ Output
 
     sin(x)
 
+    
     define f(x) = (2/3)*cos(x)-(1/2)*x^(4/7)+49*(cos(x)-sin(x))+1
     integrate f(x)
 Output
