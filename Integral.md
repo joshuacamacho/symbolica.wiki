@@ -28,7 +28,7 @@ A token class is used in the tree. It looks like this
 ```
 The eval function starts the recursive method, aptly named **recurse()**. Psuedocode for the recursive method
 
-```java       
+      
         public String recurse(Node n, String input){
             set current node to input
             
@@ -53,14 +53,14 @@ The eval function starts the recursive method, aptly named **recurse()**. Psuedo
 		    Make new CommonIntegralMap instance
                     return the evaluted integral for the base part of input
                 }
-		if(!multipleTerms(s)){
+		if( The input is not multiple terms ){
                     //Base case
                     Make new CommonIntegralMap instance
                     return the evaluted integral for the base part of input 
 		}
 		return "Unable to evaluate";
 	}
-```
+
 
 This diagram gives a picture of how a function like (2/3)*(cos(x)+1)+sin(x)+x^(2) would get broken up into the tree
 
