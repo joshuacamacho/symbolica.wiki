@@ -58,7 +58,7 @@ The eval function starts the recursive method, aptly named **recurse()**. Psuedo
                     //Base case
                     Make new CommonIntegralMap instance
                     return the evaluted integral for the base part of input 
-		}
+                }
         }
 
 
