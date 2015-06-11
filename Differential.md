@@ -1,6 +1,5 @@
+#![](http://i.imgur.com/8oT8Bdp.png) Differential Calculus
 
-# Differential Calculus
-![](http://i.imgur.com/8X8iBpO.png?1)
 
 ### Capabilities
 Symbolica is capable of taking the derivative of just about any differentiable function. Even complex expressions involving the chain rule, product rule, and quotient rule are evaluated correctly.
