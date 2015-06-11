@@ -30,40 +30,25 @@ The eval function starts the recursive method, aptly named **recurse()**
 
 ```java       
         public String recurse(Node n, String input){
-            n.data = input ; // set current node to input
-            if( multipleTerms(input) ){
-                  
-                String top=getTopTerm(s);
-                String bottom=getBottomTerm(s);
-                n.termConnect=getTermConnect(s);
-                n.leftchild=new Node();
-                n.rightchild=new Node();
-                n.leftchild.data=recurse(n.leftchild,top);
-                n.rightchild.data=recurse(n.rightchild,bottom);
-                return n.leftchild.data + n.termConnect + n.rightchild.data;
+            set current node to input
+            if( The input is multiple terms separated by a + or - ){
+                  Recursive case
+                  Split the input and store in children by calling
+                  recurse on the input split by + or -
+                  return the children connected by a + or -
 		}
-		if(constantMultiplier(s)){
-			if(multipleTerms(getBase(s))){
-				String mult=getMult(s);
-				s=getBase(s);
-				String top=getTopTerm(s);
-				String bottom=getBottomTerm(s);
-                                n.termConnect=getTermConnect(s);
-				n.leftchild=new Node();
-				n.rightchild=new Node();
-				n.leftchild.data=recurse(n.leftchild,top);
-				n.rightchild.data=recurse(n.rightchild,bottom);
-				return mult+ "*(" + n.leftchild.data + n.termConnect + n.rightchild.data+")";
+            if( The input is being multiplied by a constant ){
+                Recursive case that has two seperate cases itself 
+			if( The function is multiple terms separed by a + or - ){
+            Split the input and store in children by calling
+                      recurse on the input split by + or -
+                  return the children connected by a + or -
 			}else{
-				String mult=getMult(s);
-				s=getBase(s);
-				CommonIntegralMap m= new CommonIntegralMap();
-				return mult+"*"+m.getIntegral(s);
+				
 			}
 		}
 		if(!multipleTerms(s)){
-			CommonIntegralMap m= new CommonIntegralMap();
-			return m.getIntegral(s);
+            
 		}
 		return "Unable to evaluate";
 	}
