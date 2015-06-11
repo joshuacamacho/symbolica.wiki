@@ -50,7 +50,7 @@ The eval function starts the recursive method, aptly named **recurse()**. Psuedo
 
                 }else{
                     //Base case
-		    Make new CommonIntegralMap instance
+                    Make new CommonIntegralMap instance
                     return the evaluted integral for the base part of input
                 }
 		if( The input is not multiple terms ){
