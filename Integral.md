@@ -26,7 +26,7 @@ A token class is used in the tree. It looks like this
 	    Node rightchild;
         }
 ```
-The eval function starts the recursive method, aptly named **recurse()**
+The eval function starts the recursive method, aptly named **recurse()**. Psuedocode for the recursive method
 
 ```java       
         public String recurse(Node n, String input){
@@ -39,13 +39,18 @@ The eval function starts the recursive method, aptly named **recurse()**
                   return the children connected by a + or -
             }
             if( The input is being multiplied by a constant ){
+
                 Recursive case that has two seperate cases itself 
-			if( The function is multiple terms separed by a + or - ){
-            Split the input and store in children by calling
-                      recurse on the input split by + or -
-                  return the children connected by a + or -
-			}else{
-				
+
+                if( The non-constant multiplier part of the input is multiple terms separed by a + or - ){
+
+                    Split the input and store in children by calling
+                    recurse on the input split by + or -
+                    return the children connected by a + or -
+
+                }else (The input is {
+		    Make new CommonIntegralMap instance
+                    return the evaluted integral for the		
 			}
 		}
 		if(!multipleTerms(s)){
