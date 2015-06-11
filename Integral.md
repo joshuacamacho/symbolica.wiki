@@ -9,8 +9,8 @@ Integration is implemented recursively, using a tree to break the equation input
 
 ```java
     Integral foo = new Integral();
-    foo.eval("cos(x)");
-    System.out.println(foo.get_antiderivative());
+    foo.eval( "cos(x)" );
+    System.out.println( foo.get_antiderivative() );
 ```
 Output
 
