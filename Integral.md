@@ -74,6 +74,7 @@ The function is broken apart until the base function is found. Then the CommonIn
 ```
 ### Examples
 **Base function**
+
     define f(x) = cos(x)
     integrate f(x)
 Output
@@ -81,6 +82,7 @@ Output
     sin(x)
 
 **Constant multiplier rule and addition/subtraction rule**
+
     define f(x) = (2/3)*cos(x)-(1/2)*x^(4/7)+49*(cos(x)-sin(x))+1
     integrate f(x)
 Output
@@ -88,6 +90,7 @@ Output
     (2/3)*sin(x)-(1/2)*(7/11)*x^(11/7)+49*(sin(x)--cos(x))+1*x
 
 **Basic U-sub **
+
     define f(x) = e^(sin(x))*cos(x)
     integrate f(x)
 Output
