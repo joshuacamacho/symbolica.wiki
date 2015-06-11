@@ -23,10 +23,21 @@ public class Parse_Tree extends Binary_Tree<Token>{
 ```
 ### Examples
 
+Input:
+
     define f(x) = sin(ln(x))
     differentiate f(x)
 
-Output 
+Output:
     
     cos(ln(x))1/(x)
+
+Input:
+
+    define g(x) = sin(cos(x))x^(7)
+    differentiate g(x)
+
+Output:
+   
+    x^(7)cos(cos(x))(-sin(x)) + sin(cos(x))7x^(6)
 
