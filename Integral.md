@@ -8,9 +8,9 @@ Symbolica is capable of handling some basic types of integration. Currently, Sym
 Integration is implemented recursively, using a tree to break the equation input by different cases. A new integral instance is created and passing the equation into the **eval()** function creates the tree and solves the integral. Then **get_antiderivative()** is called to return the evaluated integral. 
 
 ```java
-        Integral foo = new Integral();
-        foo.eval("cos(x)");
-        System.out.println(foo.get_antiderivative());
+    Integral foo = new Integral();
+    foo.eval("cos(x)");
+    System.out.println(foo.get_antiderivative());
 ```
 Output
 
