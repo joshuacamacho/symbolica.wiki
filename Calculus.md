@@ -11,6 +11,7 @@ The following rules are included for computing derivatives
     Chain Rule              dy/dx f(g(x))     = f'(g(x))g'(x)
 
 # Integral Calculus
+Integral calculus is handled by the Calculus.Integral package. To see an in depth explanation of the inner-workings of the Calculus.Differential package, go to the [Integral]   (https://github.com/joshuacamacho/symbolica/wiki/Integral) page.
 The following rules are included for solving integrals
 
     Constant Rule             ∫ a dx         =  a*x + C
