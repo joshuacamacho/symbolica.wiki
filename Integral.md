@@ -31,12 +31,13 @@ The eval function starts the recursive method, aptly named **recurse()**
 ```java       
         public String recurse(Node n, String input){
             set current node to input
+            
             if( The input is multiple terms separated by a + or - ){
-                  Recursive case
+                  //Recursive case
                   Split the input and store in children by calling
                   recurse on the input split by + or -
                   return the children connected by a + or -
-		}
+            }
             if( The input is being multiplied by a constant ){
                 Recursive case that has two seperate cases itself 
 			if( The function is multiple terms separed by a + or - ){
