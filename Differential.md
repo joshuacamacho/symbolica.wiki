@@ -45,3 +45,12 @@ Output:
    
     x^(7)cos(cos(x))(-sin(x)) + sin(cos(x))7x^(6)
 
+**Quotient Rule**
+
+Input:
+
+    sin(x)/ln(x)
+
+Output:
+
+    (ln(x)cos(x) - sin(x)(1/x))/(ln(x))^2
