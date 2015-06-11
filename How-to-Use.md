@@ -8,4 +8,4 @@ For integration function input has to be as specific as possible with correct pa
     sin(sin(x))*cos(x)
     12*((1/2)*x^(2/3)+1)
 
-**Multiplication signs are required**
+**Note that multiplication signs are required!**
