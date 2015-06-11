@@ -41,7 +41,6 @@ The eval function starts the recursive method, aptly named **recurse()**. Psuedo
             if( The input is being multiplied by a constant ){
 
                 //Recursive case that has two seperate cases itself 
-
                 if( The input is multiple terms separed by a + or - ){
                     //Recursive case
                     Split the input and store in children by calling
@@ -53,12 +52,14 @@ The eval function starts the recursive method, aptly named **recurse()**. Psuedo
                     Make new CommonIntegralMap instance
                     return the evaluted integral for the base part of input
                 }
+
 		if( The input is not multiple terms ){
                     //Base case
                     Make new CommonIntegralMap instance
                     return the evaluted integral for the base part of input 
 		}
-		return "Unable to evaluate";
+
+		
 	}
 
 
