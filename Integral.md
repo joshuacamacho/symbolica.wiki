@@ -14,7 +14,7 @@ Integration is implemented recursively, using a tree to break the equation input
 ```
 Output
 
-    sin(x)
+        sin(x)
 
 A token class is used in the tree. It looks like this
 ```java
