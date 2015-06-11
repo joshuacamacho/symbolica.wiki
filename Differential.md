@@ -1,4 +1,4 @@
-#![](http://i.imgur.com/zHcI1PO.png?1) Differential Calculus
+#![](http://i.imgur.com/Npb3YdC.png) Differential Calculus
 
 
 ### Capabilities
