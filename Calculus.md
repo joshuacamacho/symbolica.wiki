@@ -1,4 +1,5 @@
 # Differential Calculus
+Differential calculus is handled by the Calculus.Differential package. To see an in depth explanation of the inner-workings of the Calculus.Differential package, go to the [Differential]   (https://github.com/joshuacamacho/symbolica/wiki/Differential) page.
 The following rules are included for computing derivatives
 
     Constant Rule           dy/dx C           =  0
