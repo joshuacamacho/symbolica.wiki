@@ -89,7 +89,7 @@ Output
     
     (2/3)*sin(x)-(1/2)*(7/11)*x^(11/7)+49*(sin(x)--cos(x))+1*x
 
-**Basic U-sub **
+**Basic U-sub**
 
     define f(x) = e^(sin(x))*cos(x)
     integrate f(x)
