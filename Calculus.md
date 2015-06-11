@@ -1,5 +1,6 @@
 # Differential Calculus
 The following rules are included for computing derivatives
+
     Constant Rule             dy/dx C           =  0
     Power Rule                dy/dx x^(n)       =  nx^(n-1)
     Addition Rule             dy/dx f(x) + g(x) =  f'(x) + g'(x)
