@@ -20,10 +20,10 @@ A token class is used in the tree. It looks like this
 ```java
     // Token Class to be used in integral tree 
     public class Node {
-	    String data; // The current function being evaluated
-            String termConnect; // Operator connecting the children
-	    Node leftchild;
-	    Node rightchild;
+        String data; // The current function being evaluated
+        String termConnect; // Operator connecting the children
+        Node leftchild;
+        Node rightchild;
     }
 ```
 The eval function starts the recursive method, aptly named **recurse()**. Psuedocode for the recursive method
