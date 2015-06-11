@@ -40,9 +40,9 @@ The eval function starts the recursive method, aptly named **recurse()**. Psuedo
             }
             if( The input is being multiplied by a constant ){
 
-                Recursive case that has two seperate cases itself 
+                //Recursive case that has two seperate cases itself 
 
-                if( The base part of the input is multiple terms separed by a + or - ){
+                if( The input is multiple terms separed by a + or - ){
                     //Recursive case
                     Split the input and store in children by calling
                     recurse on the input split by + or -
