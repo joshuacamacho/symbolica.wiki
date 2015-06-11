@@ -3,10 +3,10 @@
 ![](http://i.imgur.com/8X8iBpO.png?1)
 
 ### Capabilities
-Symbolica is capable of taking the derivative of just about any differentiable function. Even complex expressions involving the chain rule, product rule, or quotient rule are evaluated correctly.
+Symbolica is capable of taking the derivative of just about any differentiable function. Even complex expressions involving the chain rule, product rule, and quotient rule are evaluated correctly.
 
 ### Implementation Details
-In order to handle parsing the string that represents a mathematical function, the differential package contains a Parse_Tree 
+In order to handle parsing a string representing a mathematical function, the differential package contains a Parse_Tree object. The Parse_Tree class inherits from the Binary_Tree class which implements the standard Binary Tree interface. Each node holds a Token object which keeps track of 
 
 ```java
 public class Parse_Tree extends Binary_Tree<Token>{
