@@ -1,4 +1,12 @@
 # Differential Calculus
+The following rules are included for computing derivatives
+    Constant Rule             dy/dx C           =  0
+    Power Rule                dy/dx x^(n)       =  nx^(n-1)
+    Addition Rule             dy/dx f(x) + g(x) =  f'(x) + g'(x)
+    Difference Rule           dy/dx f(x) - g(x) =  f'(x) - g'(x)
+    Product Rule              dy/dx f(x)g(x)    = f(x)g'(x) + f'(x)g(x)
+    Quotient Rule             dy/dx f(x)/g(x)   = (f'(x)g(x) - f(x)g'(x))/[g(x)]^(2)
+    Chain Rule                dy/dx f(g(x))     = f'(g(x))g'(x)
 
 # Integral Calculus
 The following rules are included for solving integrals
