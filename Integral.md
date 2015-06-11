@@ -19,7 +19,7 @@ Output
 A token class is used in the tree. It looks like this
 ```java
         // Token Class to be used in integral tree 
-        public class Node {
+    public class Node {
 	    String data; // The current function being evaluated
             String termConnect; // Operator connecting the children
 	    Node leftchild;
