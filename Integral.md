@@ -42,19 +42,21 @@ The eval function starts the recursive method, aptly named **recurse()**. Psuedo
 
                 Recursive case that has two seperate cases itself 
 
-                if( The non-constant multiplier part of the input is multiple terms separed by a + or - ){
-
+                if( The base part of the input is multiple terms separed by a + or - ){
+                    //Recursive case
                     Split the input and store in children by calling
                     recurse on the input split by + or -
                     return the children connected by a + or -
 
-                }else (The input is {
+                }else{
+                    //Base case
 		    Make new CommonIntegralMap instance
-                    return the evaluted integral for the		
-			}
-		}
+                    return the evaluted integral for the base part of input
+                }
 		if(!multipleTerms(s)){
-            
+                    //Base case
+                    Make new CommonIntegralMap instance
+                    return the evaluted integral for the base part of input 
 		}
 		return "Unable to evaluate";
 	}
