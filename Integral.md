@@ -24,7 +24,7 @@ A token class is used in the tree. It looks like this
             String termConnect; // Operator connecting the children
 	    Node leftchild;
 	    Node rightchild;
-        }
+    }
 ```
 The eval function starts the recursive method, aptly named **recurse()**. Psuedocode for the recursive method
 
