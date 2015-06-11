@@ -73,3 +73,17 @@ The function is broken apart until the base function is found. Then the CommonIn
         return m.getIntegral(input);
 ```
 ### Examples
+    define f(x) = cos(x)
+    integrate f(x)
+Output
+    sin(x)
+
+    define f(x) = (2/3)*cos(x)-(1/2)*x^(4/7)+49*(cos(x)-sin(x))+1
+    integrate f(x)
+Output
+    (2/3)*sin(x)-(1/2)*(7/11)*x^(11/7)+49*(sin(x)--cos(x))+1*x
+
+    define f(x) = e^(sin(x))*cos(x)
+    integrate f(x)
+Output
+    e^(sin(x))
