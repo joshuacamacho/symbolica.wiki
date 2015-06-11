@@ -53,7 +53,7 @@ The eval function starts the recursive method, aptly named **recurse()**. Psuedo
                     return the evaluted integral for the base part of input
                 }
 
-		if( The input is not multiple terms ){
+                if( The input is not multiple terms ){
                     //Base case
                     Make new CommonIntegralMap instance
                     return the evaluted integral for the base part of input 
